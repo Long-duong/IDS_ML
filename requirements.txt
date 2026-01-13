@@ -1,0 +1,2 @@
+pip install pandas numpy scikit-learn joblib flask flask-cors flask-socketio python-socketio psutil scapy watchdog
+
